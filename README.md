@@ -1,6 +1,6 @@
 # ffmpeg-for-creators
 
-Copy-paste [FFmpeg](https://ffmpeg.org/) recipes and small scripts for artists, streamers and content creators.
+[FFmpeg](https://ffmpeg.org/) recipes and small scripts for artists, streamers and content creators.
 
 I'm Hakim (Doc Surreal), an artist and developer learning FFmpeg in public. This repo collects the commands I actually use, explained in plain English, so you can understand what each one does instead of just pasting it.
 
