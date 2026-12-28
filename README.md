@@ -1,10 +1,14 @@
 # ffmpeg-for-creators
 
+**Spend less time processing media. Spend more time creating.**
+
 [FFmpeg](https://ffmpeg.org/) recipes and small scripts for artists, streamers and content creators.
 
 I'm Hakim (Doc Surreal), an artist and developer learning FFmpeg in public. This repo collects the commands I actually use, explained in plain English, so you can understand what each one does instead of just pasting it.
 
 **The idea:** let the tools handle the tedious parts of video (converting, resizing, compressing, captions) so you get more time for the creative parts. The art stays human.
+
+[Installation](#install-ffmpeg) · [Scripts](#scripts) · [Recipes](#recipes) · [Roadmap](#roadmap) · [Changelog](CHANGELOG.md) · [Contributing](#contributing)
 
 ---
 
@@ -144,6 +148,10 @@ Puts `logo.png` in the bottom-right corner, 40 px from the edges.
 I use AI to help write and explain FFmpeg commands. The rule I follow: **never run a command you can't explain.** Ask the AI what each flag does, test on a copy, and check the result yourself.
 
 ---
+
+## Roadmap
+
+Explore the [open feature issues](https://github.com/docsurreal/ffmpeg-for-creators/issues) for planned video, audio, image and animation, caption, publishing, automation, and foundation improvements. Planned features are not yet implemented.
 
 ## Contributing
 
