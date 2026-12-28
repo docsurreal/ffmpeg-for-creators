@@ -1,0 +1,12 @@
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.mp3
+*.wav
+*.m4a
+*.gif
+*.png
+*.jpg
+.DS_Store
