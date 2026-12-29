@@ -8,7 +8,7 @@ I'm Hakim (Doc Surreal), an artist and developer learning FFmpeg in public. This
 
 **The idea:** let the tools handle the tedious parts of video (converting, resizing, compressing, captions) so you get more time for the creative parts. The art stays human.
 
-[Installation](#install-ffmpeg) · [Scripts](#scripts) · [Recipes](#recipes) · [Roadmap](#roadmap) · [Changelog](CHANGELOG.md) · [Contributing](#contributing)
+[Installation](#install-ffmpeg) · [Scripts](#scripts) · [Recipes](#recipes) · [Cheat Sheet](CHEATSHEET.md) · [Roadmap](#roadmap) · [Changelog](CHANGELOG.md) · [Contributing](#contributing)
 
 ---
 
@@ -53,6 +53,8 @@ Real result: a 103 MB, 86-second video came out at 63 MB with no visible quality
 ---
 
 ## Recipes
+
+For the organized quick reference, see the [living FFmpeg cheat sheet](CHEATSHEET.md). It grows as recipes and scripts are added.
 
 Replace `input.mp4` and `output.mp4` with your own file names. Put quotes around names with spaces.
 
@@ -155,7 +157,7 @@ Explore the [open feature issues](https://github.com/docsurreal/ffmpeg-for-creat
 
 ## Contributing
 
-Got a recipe that saved you time? Open an issue or a pull request. Plain-English explanations are the whole point, so include one.
+Got a recipe that saved you time? Open an issue or a pull request. Plain-English explanations are the whole point, so include one. When adding or changing a recipe, update the [cheat sheet](CHEATSHEET.md#maintenance) and changelog in the same PR as appropriate, and record validation results.
 
 ## License
 
