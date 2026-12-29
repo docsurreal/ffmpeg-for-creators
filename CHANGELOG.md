@@ -10,6 +10,8 @@ All notable changes to this project will be documented here.
 - Cross-platform installation instructions and plain-English command explanations.
 - README navigation and a link to the feature backlog.
 
+- Living FFmpeg cheat sheet with 32 command examples, including 31 standalone commands smoke-tested on generated media and a link to the existing compression script.
+
 ### Planned
 - Video and audio processing tools.
 - Image and animation utilities.
